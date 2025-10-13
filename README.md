@@ -24,10 +24,11 @@ I love building **scalable cloud solutions**, automating **DevOps pipelines**, a
 
 ---
 
-### 💡 **Top Languages**
+### 💡 Top Languages
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmelChayeb&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmelChayeb&layout=compact&theme=radical&langs_count=8&hide=html,css" alt="Top Languages" />
 </p>
+
 
 ---
 
